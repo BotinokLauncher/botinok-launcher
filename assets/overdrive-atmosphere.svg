@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <radialGradient id="acidGlow" cx="0" cy="0" r="1" gradientTransform="matrix(660 270 -230 562 1100 160)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9ff41" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#c9ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientTransform="matrix(540 270 -230 460 290 770)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66f5dc" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#66f5dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wire" x1="180" x2="1310" y1="750" y2="85" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66f5dc" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c9ff41" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#c9ff41" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#d6ff6b" fill-opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="900" fill="url(#acidGlow)"/>
+  <rect width="1440" height="900" fill="url(#cyanGlow)"/>
+  <path d="M-120 738C122 627 181 826 420 707s320-260 528-181 300 102 566-70" stroke="url(#wire)" stroke-width="1.2"/>
+  <path d="M-128 795C108 688 199 865 454 751s306-247 519-166 322 100 568-73" stroke="url(#wire)" stroke-opacity=".65"/>
+  <path d="M-70 294C195 394 259 183 501 285s337 241 559 112 309-141 473-59" stroke="url(#wire)" stroke-opacity=".5"/>
+  <path d="M0 0h1440v900H0z" fill="url(#dots)" fill-opacity=".22"/>
+  <circle cx="1080" cy="204" r="148" stroke="#c9ff41" stroke-opacity=".08"/>
+  <circle cx="1080" cy="204" r="196" stroke="#66f5dc" stroke-opacity=".06" stroke-dasharray="3 11"/>
+</svg>

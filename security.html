@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a15">
+  <title>Правила тестирования безопасности — BOTINOK</title>
+  <link rel="icon" href="assets/botinok-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="BOTINOK — на главную"><img src="assets/botinok-mark.svg" alt="" width="42" height="42"><span><strong>BOTINOK</strong><small>LAUNCHER</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+    <nav id="site-nav" class="site-nav" aria-label="Основная навигация"><a href="index.html#download">Скачать</a><a href="index.html#features">Возможности</a><a href="index.html#testing">Тестирование</a><a class="nav-cta" href="index.html">На главную</a></nav>
+  </header>
+  <main id="main" class="section-wrap security-page">
+    <p class="eyebrow">BOTINOK · ОТКРЫТОЕ ТЕСТИРОВАНИЕ</p>
+    <h1>Правила ответственного тестирования</h1>
+    <p class="security-intro">Мы приветствуем сообщения об ошибках и уязвимостях в BOTINOK. Проверяй только собственную среду и действуй так, чтобы не затронуть других людей.</p>
+
+    <div class="security-grid">
+      <section class="security-card">
+        <h2>Что входит в область тестирования</h2>
+        <ul>
+          <li>Официальные сборки BOTINOK Launcher и их локальная работа.</li>
+          <li>Этот сайт и его файлы после публикации.</li>
+          <li>Тесты выполняются на твоём устройстве или в среде, на проверку которой у тебя есть разрешение.</li>
+        </ul>
+      </section>
+      <section class="security-card">
+        <h2>Что делать нельзя</h2>
+        <ul>
+          <li>Тестировать серверы Minecraft, аккаунты, сайты или инфраструктуру Mojang/Microsoft и других пользователей.</li>
+          <li>Получать, менять или удалять чужие данные, подбирать пароли или использовать чужие учётные записи.</li>
+          <li>Создавать нагрузку, мешающую работе сервиса, или запускать вредоносный код.</li>
+          <li>Публиковать рабочие инструкции по эксплуатации до исправления проблемы.</li>
+        </ul>
+      </section>
+      <section class="security-card">
+        <h2>Как подготовить сообщение</h2>
+        <ol>
+          <li>Укажи версию лаунчера и операционную систему.</li>
+          <li>Опиши проблему и шаги воспроизведения только на своей машине.</li>
+          <li>Укажи возможное влияние, не прикладывая реальные чужие данные.</li>
+          <li>Перед отправкой удали из логов токены, никнеймы, личные пути и содержимое миров.</li>
+        </ol>
+      </section>
+      <section class="security-card">
+        <h2>Канал отправки</h2>
+        <p id="security-contact-state" class="contact-state">Для приватного сообщения об уязвимости <a href="https://t.me/BotinokLauncher?direct" target="_blank" rel="noopener noreferrer">напиши администрации BOTINOK в Telegram</a>. Не отправляй детали в <a href="https://t.me/BotinokLauncherChat" target="_blank" rel="noopener noreferrer">открытую группу BOTINOK</a>. Канальные сообщения должны быть включены администрацией.</p>
+        <p>Нажатие кнопки ниже только копирует шаблон в буфер обмена.</p>
+        <div class="report-actions"><button class="button button-secondary" type="button" data-copy-template="security">Скопировать шаблон отчёта</button></div>
+      </section>
+    </div>
+    <div class="security-callout"><strong>Безопасность важнее демонстрации.</strong> Не проверяй уязвимость на чужих устройствах, аккаунтах или серверах. Для тестов используй отдельный профиль и резервную копию своих данных.</div>
+    <p class="security-back"><a href="index.html#testing">← Вернуться к тестированию BOTINOK</a></p>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="index.html"><img src="assets/botinok-mark.svg" alt="" width="34" height="34"><span><strong>BOTINOK</strong><small>LAUNCHER</small></span></a><p>Бесплатный лаунчер. Создаём и улучшаем вместе.</p><a href="https://t.me/BotinokLauncher" target="_blank" rel="noopener noreferrer">Telegram-канал</a><a href="https://t.me/BotinokLauncherChat" target="_blank" rel="noopener noreferrer">Чат</a><a href="SECURITY.md">Файл правил</a><a href="privacy.html">Конфиденциальность</a></footer>
+  <pre class="template-source" id="security-template">Тема: BOTINOK 4.0.0 — сообщение о безопасности
+Операционная система:
+Затрагиваемый компонент:
+Краткое описание:
+Шаги для воспроизведения в своей среде:
+Возможное влияние:
+Предлагаемый способ связаться с вами:
+
+Не прикладывайте пароли, токены, чужие данные и файлы миров.</pre>
+</body>
+</html>
